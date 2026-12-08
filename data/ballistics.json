@@ -1,4 +1,52 @@
 {
+  "mk22": {
+    "meta": {
+      "mil_to_moa": 3.438,
+      "zero_bias_offsets_mil": {
+        "100": 0.0, "200": -0.1, "300": -0.1, "400": 0.2, "500": -0.1,
+        "600": -0.1, "700": 0.1, "800": 0.0, "900": 0.1, "1000": 0.0
+      }
+    },
+    "ballistics": [
+      { "distance_m": 100, "drop_100m_zero_mil": 0.0 },
+      { "distance_m": 125, "drop_100m_zero_mil": 0.1 },
+      { "distance_m": 150, "drop_100m_zero_mil": 0.2 },
+      { "distance_m": 175, "drop_100m_zero_mil": 0.3 },
+      { "distance_m": 200, "drop_100m_zero_mil": 0.4 },
+      { "distance_m": 225, "drop_100m_zero_mil": 0.5 },
+      { "distance_m": 250, "drop_100m_zero_mil": 0.6 },
+      { "distance_m": 275, "drop_100m_zero_mil": 0.7 },
+      { "distance_m": 300, "drop_100m_zero_mil": 0.8 },
+      { "distance_m": 325, "drop_100m_zero_mil": 1.0 },
+      { "distance_m": 350, "drop_100m_zero_mil": 1.2 },
+      { "distance_m": 375, "drop_100m_zero_mil": 1.4 },
+      { "distance_m": 400, "drop_100m_zero_mil": 1.6 },
+      { "distance_m": 425, "drop_100m_zero_mil": 1.8 },
+      { "distance_m": 450, "drop_100m_zero_mil": 2.0 },
+      { "distance_m": 475, "drop_100m_zero_mil": 2.2 },
+      { "distance_m": 500, "drop_100m_zero_mil": 2.3 },
+      { "distance_m": 525, "drop_100m_zero_mil": 2.4 },
+      { "distance_m": 550, "drop_100m_zero_mil": 2.6 },
+      { "distance_m": 575, "drop_100m_zero_mil": 2.9 },
+      { "distance_m": 600, "drop_100m_zero_mil": 3.2 },
+      { "distance_m": 625, "drop_100m_zero_mil": 3.4 },
+      { "distance_m": 650, "drop_100m_zero_mil": 3.7 },
+      { "distance_m": 675, "drop_100m_zero_mil": 4.0 },
+      { "distance_m": 700, "drop_100m_zero_mil": 4.2 },
+      { "distance_m": 725, "drop_100m_zero_mil": 4.4 },
+      { "distance_m": 750, "drop_100m_zero_mil": 4.7 },
+      { "distance_m": 775, "drop_100m_zero_mil": 5.0 },
+      { "distance_m": 800, "drop_100m_zero_mil": 5.2 },
+      { "distance_m": 825, "drop_100m_zero_mil": 5.5 },
+      { "distance_m": 850, "drop_100m_zero_mil": 5.8 },
+      { "distance_m": 875, "drop_100m_zero_mil": 6.0 },
+      { "distance_m": 900, "drop_100m_zero_mil": 6.3 },
+      { "distance_m": 925, "drop_100m_zero_mil": 6.6 },
+      { "distance_m": 950, "drop_100m_zero_mil": 6.9 },
+      { "distance_m": 975, "drop_100m_zero_mil": 7.2 },
+      { "distance_m": 1000, "drop_100m_zero_mil": 7.6 }
+    ]
+  },
   "sv98": {
     "meta": {
       "muzzle_velocity_ms": 830,

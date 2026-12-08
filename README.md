@@ -14,7 +14,9 @@ The raw column shows the uncorrected 100 m zero drop. Two correction columns sho
 
 The optional 6–10× reticle readings are the supplied values for a **100 m zero**, independent of the two correction columns. Negative marks indicate positions above the graduated reference; values beyond the maximum mark are flagged.
 
-Selected rows are saved in the browser, separately for each gun. **Clear all pins** at the top clears every gun's saved pins. The compact layout keeps 100–800 m visible at a 1280×720 viewport with default browser zoom. Data and readings are game-specific and depend on the accuracy of the supplied measurements.
+The MK22 raw values are transcribed from the supplied 100–1000 m range card in 25 m steps, with the supplied per-zero mil biases stored separately. Both rifles use the same correction formula.
+
+Selected rows are saved in the browser, separately for each gun. **Clear all pins** at the top clears every gun's saved pins. Rows are 32 px tall (40 px at whole hundreds) for a more readable range card, roughly twice the previous vertical spacing. Data and readings are game-specific and depend on the accuracy of the supplied measurements.
 
 ## GitHub Pages
 
