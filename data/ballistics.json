@@ -1,0 +1,57 @@
+{
+  "sv98": {
+    "meta": {
+      "muzzle_velocity_ms": 830,
+      "mil_to_moa": 3.438,
+      "head_height_cm": 25,
+      "scope_6_10x_moa": {
+        "center_offset_moa": 5.0,
+        "held_breath_zoom_multiplier": 1.154,
+        "max_graduated_mark": 20.0
+      },
+      "zero_bias_offsets_mil": {
+        "100": 0.0, "200": -0.2, "300": -0.2, "400": 0.5, "500": -0.2,
+        "600": 0.0, "700": 0.0, "800": 0.0, "900": 0.0, "1000": 0.0
+      }
+    },
+    "ballistics": [
+      { "distance_m": 100, "drop_100m_zero_mil": 0.0, "active_zero_m": 100, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 2.50, "true_moa": 0.0, "moa_6_10x_unheld": -5.0, "moa_6_10x_held": -5.0 },
+      { "distance_m": 125, "drop_100m_zero_mil": 0.3, "active_zero_m": 100, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.3, "head_height_mil": 2.00, "true_moa": 1.0, "moa_6_10x_unheld": -4.0, "moa_6_10x_held": -3.8 },
+      { "distance_m": 150, "drop_100m_zero_mil": 0.5, "active_zero_m": 100, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.5, "head_height_mil": 1.67, "true_moa": 1.7, "moa_6_10x_unheld": -3.3, "moa_6_10x_held": -3.0 },
+      { "distance_m": 175, "drop_100m_zero_mil": 0.6, "active_zero_m": 100, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.6, "head_height_mil": 1.43, "true_moa": 2.1, "moa_6_10x_unheld": -2.9, "moa_6_10x_held": -2.6 },
+      { "distance_m": 200, "drop_100m_zero_mil": 0.8, "active_zero_m": 200, "zero_bias_mil": -0.2, "adjusted_holdover_mil": -0.2, "head_height_mil": 1.25, "true_moa": 2.8, "moa_6_10x_unheld": -2.2, "moa_6_10x_held": -1.8 },
+      { "distance_m": 225, "drop_100m_zero_mil": 0.9, "active_zero_m": 200, "zero_bias_mil": -0.2, "adjusted_holdover_mil": -0.1, "head_height_mil": 1.11, "true_moa": 3.1, "moa_6_10x_unheld": -1.9, "moa_6_10x_held": -1.4 },
+      { "distance_m": 250, "drop_100m_zero_mil": 1.0, "active_zero_m": 200, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.0, "head_height_mil": 1.00, "true_moa": 3.4, "moa_6_10x_unheld": -1.6, "moa_6_10x_held": -1.0 },
+      { "distance_m": 275, "drop_100m_zero_mil": 1.1, "active_zero_m": 200, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.1, "head_height_mil": 0.91, "true_moa": 3.8, "moa_6_10x_unheld": -1.2, "moa_6_10x_held": -0.6 },
+      { "distance_m": 300, "drop_100m_zero_mil": 1.2, "active_zero_m": 300, "zero_bias_mil": -0.2, "adjusted_holdover_mil": -0.2, "head_height_mil": 0.83, "true_moa": 4.1, "moa_6_10x_unheld": -0.9, "moa_6_10x_held": -0.2 },
+      { "distance_m": 325, "drop_100m_zero_mil": 1.4, "active_zero_m": 300, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.77, "true_moa": 4.8, "moa_6_10x_unheld": -0.2, "moa_6_10x_held": 0.6 },
+      { "distance_m": 350, "drop_100m_zero_mil": 1.7, "active_zero_m": 300, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.3, "head_height_mil": 0.71, "true_moa": 5.8, "moa_6_10x_unheld": 0.8, "moa_6_10x_held": 1.7 },
+      { "distance_m": 375, "drop_100m_zero_mil": 1.9, "active_zero_m": 300, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.5, "head_height_mil": 0.67, "true_moa": 6.5, "moa_6_10x_unheld": 1.5, "moa_6_10x_held": 2.5 },
+      { "distance_m": 400, "drop_100m_zero_mil": 2.2, "active_zero_m": 400, "zero_bias_mil": 0.5, "adjusted_holdover_mil": 0.5, "head_height_mil": 0.63, "true_moa": 7.6, "moa_6_10x_unheld": 2.6, "moa_6_10x_held": 3.7 },
+      { "distance_m": 425, "drop_100m_zero_mil": 2.4, "active_zero_m": 400, "zero_bias_mil": 0.5, "adjusted_holdover_mil": 0.7, "head_height_mil": 0.59, "true_moa": 8.3, "moa_6_10x_unheld": 3.3, "moa_6_10x_held": 4.5 },
+      { "distance_m": 450, "drop_100m_zero_mil": 2.6, "active_zero_m": 400, "zero_bias_mil": 0.5, "adjusted_holdover_mil": 0.9, "head_height_mil": 0.56, "true_moa": 8.9, "moa_6_10x_unheld": 3.9, "moa_6_10x_held": 5.3 },
+      { "distance_m": 475, "drop_100m_zero_mil": 2.8, "active_zero_m": 400, "zero_bias_mil": 0.5, "adjusted_holdover_mil": 1.1, "head_height_mil": 0.53, "true_moa": 9.6, "moa_6_10x_unheld": 4.6, "moa_6_10x_held": 6.1 },
+      { "distance_m": 500, "drop_100m_zero_mil": 3.0, "active_zero_m": 500, "zero_bias_mil": -0.2, "adjusted_holdover_mil": -0.2, "head_height_mil": 0.50, "true_moa": 10.3, "moa_6_10x_unheld": 5.3, "moa_6_10x_held": 6.9 },
+      { "distance_m": 525, "drop_100m_zero_mil": 3.2, "active_zero_m": 500, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.48, "true_moa": 11.0, "moa_6_10x_unheld": 6.0, "moa_6_10x_held": 7.7 },
+      { "distance_m": 550, "drop_100m_zero_mil": 3.5, "active_zero_m": 500, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.3, "head_height_mil": 0.45, "true_moa": 12.0, "moa_6_10x_unheld": 7.0, "moa_6_10x_held": 8.9 },
+      { "distance_m": 575, "drop_100m_zero_mil": 3.8, "active_zero_m": 500, "zero_bias_mil": -0.2, "adjusted_holdover_mil": 0.6, "head_height_mil": 0.43, "true_moa": 13.1, "moa_6_10x_unheld": 8.1, "moa_6_10x_held": 10.1 },
+      { "distance_m": 600, "drop_100m_zero_mil": 4.1, "active_zero_m": 600, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.42, "true_moa": 14.1, "moa_6_10x_unheld": 9.1, "moa_6_10x_held": 11.3 },
+      { "distance_m": 625, "drop_100m_zero_mil": 4.4, "active_zero_m": 600, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.3, "head_height_mil": 0.40, "true_moa": 15.1, "moa_6_10x_unheld": 10.1, "moa_6_10x_held": 12.5 },
+      { "distance_m": 650, "drop_100m_zero_mil": 4.7, "active_zero_m": 600, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.6, "head_height_mil": 0.38, "true_moa": 16.2, "moa_6_10x_unheld": 11.2, "moa_6_10x_held": 13.6 },
+      { "distance_m": 675, "drop_100m_zero_mil": 5.0, "active_zero_m": 600, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.9, "head_height_mil": 0.37, "true_moa": 17.2, "moa_6_10x_unheld": 12.2, "moa_6_10x_held": 14.8 },
+      { "distance_m": 700, "drop_100m_zero_mil": 5.3, "active_zero_m": 700, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.36, "true_moa": 18.2, "moa_6_10x_unheld": 13.2, "moa_6_10x_held": 16.0 },
+      { "distance_m": 725, "drop_100m_zero_mil": 5.6, "active_zero_m": 700, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.3, "head_height_mil": 0.34, "true_moa": 19.3, "moa_6_10x_unheld": 14.3, "moa_6_10x_held": 17.2 },
+      { "distance_m": 750, "drop_100m_zero_mil": 5.9, "active_zero_m": 700, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.6, "head_height_mil": 0.33, "true_moa": 20.3, "moa_6_10x_unheld": 15.3, "moa_6_10x_held": 18.4 },
+      { "distance_m": 775, "drop_100m_zero_mil": 6.2, "active_zero_m": 700, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.9, "head_height_mil": 0.32, "true_moa": 21.3, "moa_6_10x_unheld": 16.3, "moa_6_10x_held": 19.6 },
+      { "distance_m": 800, "drop_100m_zero_mil": 6.5, "active_zero_m": 800, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.31, "true_moa": 22.4, "moa_6_10x_unheld": 17.4, "moa_6_10x_held": 20.8 },
+      { "distance_m": 825, "drop_100m_zero_mil": 6.8, "active_zero_m": 800, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.3, "head_height_mil": 0.30, "true_moa": 23.4, "moa_6_10x_unheld": 18.4, "moa_6_10x_held": 22.0 },
+      { "distance_m": 850, "drop_100m_zero_mil": 7.2, "active_zero_m": 800, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.7, "head_height_mil": 0.29, "true_moa": 24.8, "moa_6_10x_unheld": 19.8, "moa_6_10x_held": 23.6 },
+      { "distance_m": 875, "drop_100m_zero_mil": 7.6, "active_zero_m": 800, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 1.1, "head_height_mil": 0.29, "true_moa": 26.1, "moa_6_10x_unheld": 21.1, "moa_6_10x_held": 25.2 },
+      { "distance_m": 900, "drop_100m_zero_mil": 8.0, "active_zero_m": 900, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.28, "true_moa": 27.5, "moa_6_10x_unheld": 22.5, "moa_6_10x_held": 26.7 },
+      { "distance_m": 925, "drop_100m_zero_mil": 8.4, "active_zero_m": 900, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.4, "head_height_mil": 0.27, "true_moa": 28.9, "moa_6_10x_unheld": 23.9, "moa_6_10x_held": 28.3 },
+      { "distance_m": 950, "drop_100m_zero_mil": 8.9, "active_zero_m": 900, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.9, "head_height_mil": 0.26, "true_moa": 30.6, "moa_6_10x_unheld": 25.6, "moa_6_10x_held": 30.3 },
+      { "distance_m": 975, "drop_100m_zero_mil": 9.3, "active_zero_m": 900, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 1.3, "head_height_mil": 0.26, "true_moa": 32.0, "moa_6_10x_unheld": 27.0, "moa_6_10x_held": 31.9 },
+      { "distance_m": 1000, "drop_100m_zero_mil": 9.8, "active_zero_m": 1000, "zero_bias_mil": 0.0, "adjusted_holdover_mil": 0.0, "head_height_mil": 0.25, "true_moa": 33.7, "moa_6_10x_unheld": 28.7, "moa_6_10x_held": 33.9 }
+    ]
+  }
+}
