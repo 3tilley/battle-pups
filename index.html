@@ -16,30 +16,14 @@
         <span class="brand-mark" aria-hidden="true">✳</span>
         <span>BATTLE <strong>PUPS</strong></span>
       </a>
-      <span class="top-label"><span class="status-dot"></span> FIELD REFERENCE / 01</span>
+      <button class="clear-button" id="clear" type="button">Clear all pins</button>
     </header>
 
     <main>
-      <section class="intro">
-        <div>
-          <p class="eyebrow"><span class="dash"></span> BALLISTICS REFERENCE</p>
-          <h1>Hold your<br><em>ground.</em></h1>
-          <p class="intro-copy">A quick, low-light reference for the shot ahead. Select your setup and keep the distances you need in sight.</p>
-        </div>
-        <div class="intro-aside" aria-hidden="true">
-          <div class="reticle"><span></span></div>
-          <p>RANGE DATA<br><strong>READY WHEN YOU ARE</strong></p>
-        </div>
-      </section>
-
       <section class="workspace" aria-labelledby="setup-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">01 / CONFIGURATION</p><h2 id="setup-title">Your setup</h2></div>
-          <span class="heading-note">SET YOUR PARAMETERS</span>
-        </div>
+        <h1 id="setup-title">Holdover reference</h1>
         <div class="controls">
           <label class="control"><span>RIFLE</span><select id="gun" disabled><option>Loading…</option></select></label>
-          <label class="control"><span>SCOPE ZERO</span><select id="zero" disabled></select></label>
           <fieldset class="control units">
             <legend>UNIT</legend>
             <div class="unit-toggle">
@@ -52,25 +36,24 @@
 
       <section class="data-section" aria-labelledby="table-title">
         <div class="section-heading table-heading">
-          <div><p class="eyebrow">02 / RANGE CARD</p><h2 id="table-title">Holdover chart <span id="rifle-label"></span></h2></div>
-          <button class="clear-button" id="clear" type="button">Clear highlights <span aria-hidden="true">↗</span></button>
+          <h2 id="table-title">Range card <span id="rifle-label"></span><span id="unit-heading"> / MIL</span></h2>
         </div>
-        <div class="table-meta"><span><span class="status-dot"></span> <span id="table-summary">LOADING DATA</span></span><span>CLICK A ROW TO PIN IT <span class="asterisk">✳</span></span></div>
+        <div class="table-meta"><span id="table-summary">LOADING DATA</span><span>CLICK ROWS TO PIN</span></div>
         <p id="error" class="message error" role="alert" hidden></p>
         <p id="storage-message" class="message" role="status" hidden></p>
         <div class="table-wrap">
           <table>
-            <thead><tr><th scope="col">DISTANCE <span>/ M</span></th><th scope="col">ACTIVE ZERO <span>/ M</span></th><th scope="col">HOLDOVER <span id="unit-heading">/ MIL</span></th><th scope="col" class="pin-heading">PIN</th></tr></thead>
+            <thead><tr><th scope="col">DISTANCE <span>/ M</span></th><th scope="col">RAW <span>/ 100 M ZERO</span></th><th scope="col">LOWER ZERO</th><th scope="col">HIGHER ZERO</th><th scope="col" class="pin-heading">PIN</th></tr></thead>
             <tbody id="rows"></tbody>
           </table>
         </div>
-        <div class="table-footer"><span>NEGATIVE VALUES = HOLD BELOW AIM POINT</span><span id="row-count"></span></div>
+        <div class="table-footer"><span>↑ HOLD OVER · ↓ HOLD UNDER · — NO CORRECTION</span><span id="row-count"></span></div>
         <details id="scope-details" hidden>
           <summary>6–10× scope reference <span>100 M ZERO ONLY</span></summary>
           <p>Supplied reticle readings relative to the scope’s graduated reference, not the adjusted holdover above. Negative values are above the reference. Readings beyond the last graduated mark are flagged.</p>
           <div class="table-wrap"><table><thead><tr><th scope="col">DISTANCE / M</th><th scope="col">UNHELD / MOA</th><th scope="col">HELD / MOA</th></tr></thead><tbody id="scope-rows"></tbody></table></div>
         </details>
-        <p class="footnote"><span>✳</span> Bias corrections are included in the holdover. Pin multiple distances for quick reference; highlights are saved on this browser.</p>
+        <p class="footnote">Raw = uncorrected 100 m zero drop. Both zero columns include bias corrections. Matching colours link a correction to its zero’s range band. Pins are saved in this browser.</p>
       </section>
     </main>
     <footer><span>BATTLE PUPS <b> / </b> FIELD REFERENCE</span><span>BUILT FOR THE LONG GAME</span></footer>

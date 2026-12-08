@@ -8,13 +8,13 @@ Run `python3 -m http.server` in this directory and open `http://localhost:8000`.
 
 ## Data
 
-Edit `data/ballistics.json` to change the readings or add guns. Each gun needs a unique key, `meta.mil_to_moa`, `meta.zero_bias_offsets_mil`, and `ballistics` rows with `distance_m`, `drop_100m_zero_mil`, and `active_zero_m`. Fixed-zero choices come from the bias keys and require a matching distance in the ballistics table.
+Edit `data/ballistics.json` to change the readings or add guns. Each gun needs a unique key, `meta.mil_to_moa`, `meta.zero_bias_offsets_mil`, and `ballistics` rows with `distance_m` and `drop_100m_zero_mil`. Available zeros come from the bias keys and require matching distances in the ballistics table.
 
-The holdover is `drop at distance - drop at selected zero + bias at selected zero`, in mils. The default automatic setting uses each row's `active_zero_m`; the fixed-zero setting uses the selected zero for every row. MOA converts the adjusted mil value using `mil_to_moa`. A negative holdover means hold below the aim point. Values are rounded for display.
+The raw column shows the uncorrected 100 m zero drop. Two correction columns show `drop at distance - drop at zero + bias at zero`, for the nearest available zero at or below the distance and the next zero above it. At exact zero distances, the lower column uses that zero (and includes its bias). An unavailable zero displays `N/A`; the site does not extrapolate. MOA converts all mil values using `mil_to_moa`. Up arrows mean hold over, down arrows mean hold under, and a dash means no correction at the displayed precision. Colours link corrections to the corresponding hundred-metre range band; alternating row shading aids scanning.
 
-The optional 6–10× reticle readings are the supplied values for a **100 m zero**, not adjusted for the selected zero. They are only shown when that fixed zero is selected. Negative marks indicate positions above the graduated reference; values beyond the maximum mark are flagged.
+The optional 6–10× reticle readings are the supplied values for a **100 m zero**, independent of the two correction columns. Negative marks indicate positions above the graduated reference; values beyond the maximum mark are flagged.
 
-Selected rows are saved in the browser, separately for each gun. Data and readings are game-specific and depend on the accuracy of the supplied measurements.
+Selected rows are saved in the browser, separately for each gun. **Clear all pins** at the top clears every gun's saved pins. The compact layout keeps 100–800 m visible at a 1280×720 viewport with default browser zoom. Data and readings are game-specific and depend on the accuracy of the supplied measurements.
 
 ## GitHub Pages
 
