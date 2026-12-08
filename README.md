@@ -18,4 +18,4 @@ Selected rows are saved in the browser, separately for each gun. Data and readin
 
 ## GitHub Pages
 
-The site is published from the `main` branch root using GitHub Pages. Changes pushed to `main` are deployed automatically.
+In repository Settings → Pages, select **Deploy from a branch**, then choose the `main` branch and `/ (root)`. Once enabled, changes pushed to `main` deploy automatically.
